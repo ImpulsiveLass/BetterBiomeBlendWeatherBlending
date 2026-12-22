@@ -1,0 +1,17 @@
+{
+    "required": false,
+    "package": "fionathemortal.betterbiomeblend.common.compat.sodium.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "minVersion": "0.8",
+    "refmap": "betterbiomeblend.refmap.json",
+    "client": [
+        "MixinBiomeColorCache",
+        "MixinSodiumGameOptionPages"
+    ],
+    "mixins": [
+        
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
